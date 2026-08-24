@@ -1,25 +1,11 @@
-Yesh Racing Car
+Pixel Prone Racing Car Game
 ==========================
 
-An Outrun-style pseudo-3d racing game in HTML5 and Javascript
+An Outrun-style pseudo-3d racing game in HTML and Javascript
 
- * [play the game](http://codeincomplete.com/projects/racer/v4.final.html)
- * view the [source](https://github.com/jakesgordon/javascript-racer)
- * read about [how it works](http://codeincomplete.com/posts/2012/6/22/javascript_racer/)
+ * [play the game]((https://pixelprone-racing-game.vercel.app/))
+ 
 
-Incrementally built up in 4 parts:
-
- * play the [straight road demo](http://codeincomplete.com/projects/racer/v1.straight.html)
- * play the [curves demo](http://codeincomplete.com/projects/racer/v2.curves.html)
- * play the [hills demo](http://codeincomplete.com/projects/racer/v3.hills.html)
- * play the [final version](http://codeincomplete.com/projects/racer/v4.final.html)
-
-With detailed descriptions of how each part works:
-
- * read more about [v1 - straight roads](http://codeincomplete.com/posts/2012/6/23/javascript_racer_v1_straight)
- * read more about [v2 - curves](http://codeincomplete.com/posts/2012/6/24/javascript_racer_v2_curves/)
- * read more about [v3 - hills](http://codeincomplete.com/posts/2012/6/26/javascript_racer_v3_hills/)
- * read more about v4 - final (coming soon)
 
 A note on performance
 =====================
@@ -31,15 +17,14 @@ and the draw distance to scale to fit your machine.
 
 Currently supported browsers include:
 
- * Firefox (v12+) works great, 60fps at high res - Nice!
- * Chrome (v19+) works great, 60fps at high res... provided you dont have a bad GPU driver
- * IE9 - ok, 30fps at medium res... not great, but at least it works
+ * Firefox (v12+) works great, 60fps at high resolution - YAY!
+ * Chrome (v19+) works great, 60fps at high resolution, provided you dont have a bad GPU driver.
+ * IE9 - ok, 30fps at medium resolution, which is not great, but it works.
 
 The current state of mobile browser performance is pretty dismal. Dont expect this to be playable on
 any mobile device.
 
->> _NOTE: I havent actually spent anytime optimizing for performance yet. So it might be possible to
-   make it play well on older browsers, but that's not really what this project is about._
+>> _NOTE: I havent spent anytime optimizing for performance yet. So it might not work on older browsers, but that's not really what this project is about, hehe.
 
 A note on code structure
 ========================
@@ -55,18 +40,18 @@ code, but since its just a racing game tech demo, I have elected to [KISS](http:
 FUTURE
 ======
 
-It's quite astounding what it takes to actually [finish](http://codeincomplete.com/posts/2011/9/21/defining_finished/)
-a game, even a simple one. And this is not a project that I plan on polishing into a finished state. It should
+It's quite astounding what it takes to actually finish
+a game, even a simple one. And this is not a project that I plan on polishing into a finer state. It should
 really be considered just how to get started with a pseudo-3d racing game.
 
 If we were to try to turn it into a real game we would have to consider:
 
- * car sound fx
+ * car sound fix
  * better synchronized music
  * full screen mode
- * HUD fx (flash on fastest lap, confetti, color coded speedometer, etc)
+ * HUD fix (flash on fastest lap, confetti, color coded speedometer, etc)
  * more accurate sprite collision
- * better car AI (steering, braking etc)
+ * better car UI (steering, braking etc)
  * an actual crash when colliding at high speed
  * more bounce when car is off road
  * screen shake when off-road or collision
@@ -83,23 +68,17 @@ If we were to try to turn it into a real game we would have to consider:
  * weather effects
  * tunnels, bridges, clouds, walls, buildings
  * city, desert, ocean
- * add city of seattle and space needle to background
  * 'bad guys' - add some competetor drivers to race against as well as the 'traffic'
  * different game modes - fastest lap, 1-on-1 racing, collect coins ? shoot bad guys ?
  * a whole lot of gameplay tuning
  * ...
  * ...
 
-Related Links
-=============
 
- * [Lou's Pseudo-3d Page](http://www.extentofthejam.com/pseudo/) - high level how-to guide
- * [Racer 10k](https://github.com/onaluf/RacerJS) - another javascript racing game
-
-License
-=======
 
 [MIT](http://en.wikipedia.org/wiki/MIT_License) license.
+
+inspired by the great:(https://github.com/jakesgordon/)
 
 >> NOTE: the music tracks included in this project are royalty free resources paid for and licensed
 from [Lucky Lion Studios](http://luckylionstudios.com/). They are licensed ONLY for use in this
