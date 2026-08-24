@@ -3,7 +3,7 @@ Pixel Prone Racing Car Game
 
 An Outrun-style pseudo-3d racing game in HTML and Javascript
 
- * [play the game]((https://pixelprone-racing-game.vercel.app/))
+ * [play the game](https://pixelprone-racing-game.vercel.app/)
  
 
 
@@ -34,8 +34,7 @@ is not intended to demonstrate javascript techniques or best practices. In fact,
 keep it simple to understand it embeds the javascript for each example directly in the HTML
 page (horror!) and, even worse, uses global variables and functions (OMG!).
 
-If I was building a real game I would have much more structure and organization to the
-code, but since its just a racing game tech demo, I have elected to [KISS](http://en.wikipedia.org/wiki/KISS_principle).
+I have been working on this since June and tbh cant work on this any further (Its August now!). I have listed some additions that can be further added.
 
 FUTURE
 ======
